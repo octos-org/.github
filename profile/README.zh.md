@@ -25,7 +25,7 @@ Octos 是一个用 Rust 构建的开源 AI 智能体平台。它把任意大语�
 |------|------|
 | **[octos](https://github.com/octos-org/octos)** | 核心平台——Rust 二进制、16 家 LLM 供应商、14 个渠道、DOT 流水线引擎、多租户网关、`octos serve` Web/API 后端 |
 | **[octos-web](https://github.com/octos-org/octos-web)** | Web 客户端——内嵌于 `/app/` 的 React SPA（聊天、Slides Studio、Sites、语音），通过 UI Protocol 与 `octos serve` 通信 |
-| **[octos-tui](https://github.com/octos-org/octos-tui)** | 终端客户端——基于 UI Protocol 的 Rust TUI（实时流式、审批、diff、引导） |
+| **[octoscode](https://github.com/octos-org/octoscode)** | 终端客户端——基于 UI Protocol 的 Rust TUI（实时流式、审批、diff、引导） |
 | **[octos-hub](https://github.com/octos-org/octos-hub)** | 社区技能注册表——安装与分享智能体技能 |
 
 ## 核心能力
