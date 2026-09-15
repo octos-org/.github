@@ -24,7 +24,7 @@ Connect your LLM API keys and messaging channels. Octos handles conversation rou
 |------|-------------|
 | **[octos](https://github.com/octos-org/octos)** | Core platform — Rust binary, 16 LLM providers, 14 channels, DOT pipeline engine, multi-tenant gateway, `octos serve` web/API backend |
 | **[octos-web](https://github.com/octos-org/octos-web)** | Web client — React SPA embedded at `/app/` (chat, Slides Studio, Sites, Voice), talks to `octos serve` over the UI Protocol |
-| **[octos-tui](https://github.com/octos-org/octos-tui)** | Terminal client — Rust TUI over the UI Protocol (live streaming, approvals, diffs, onboarding) |
+| **[octoscode](https://github.com/octos-org/octoscode)** | Terminal client — Rust TUI over the UI Protocol (live streaming, approvals, diffs, onboarding) |
 | **[octos-hub](https://github.com/octos-org/octos-hub)** | Community skill registry — install and share agent skills |
 
 ## Key Capabilities
