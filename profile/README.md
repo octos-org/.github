@@ -43,27 +43,26 @@ Connect your LLM API keys and messaging channels. Octos handles conversation rou
 
 ## Install
 
+Octos Core currently has no active npm release channel. Install from [GitHub Releases](https://github.com/octos-org/octos/releases/latest), Homebrew, or source.
+
 ```bash
-# One-line installer — installs the binary + sets up `octos serve` as a service (macOS / Linux)
+# Release installer (macOS Apple Silicon, Linux x86_64/ARM64)
 curl -fsSL https://github.com/octos-org/octos/releases/latest/download/install.sh | bash
 
 # Homebrew (macOS Apple Silicon, Linux x86_64/ARM64)
-brew install octos-org/tap/octos
-
-# npm (macOS Apple Silicon, Linux x86_64/ARM64, Windows x64)
-npm install -g @octos-org/octos
+brew tap octos-org/octos https://github.com/octos-org/octos
+brew install octos-org/octos/octos
 ```
 
 ```powershell
-# Windows (PowerShell)
+# Windows x64 (PowerShell)
 irm https://github.com/octos-org/octos/releases/latest/download/install.ps1 | iex
 ```
 
-Or build from source with the full feature set (REST API + dashboard + channels):
+From a checkout of the [Octos Core repository](https://github.com/octos-org/octos), build and install the CLI:
 
 ```bash
-cargo install --path crates/octos-cli \
-    --features "api,telegram,discord,dingtalk,whatsapp,feishu,twilio,wecom,wecom-bot,audio_mp3"
+cargo install --locked --path crates/octos-cli
 ```
 
 ## Quick Start
